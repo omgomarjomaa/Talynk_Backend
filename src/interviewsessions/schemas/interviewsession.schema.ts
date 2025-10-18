@@ -31,4 +31,5 @@ export class InterviewSession {
   expressionScore?: number;
 }
 
-export const InterviewSessionSchema = SchemaFactory.createForClass(InterviewSession);
+export const InterviewSessionSchema =
+  SchemaFactory.createForClass(InterviewSession);
